@@ -1,5 +1,9 @@
 # Custom GitHub Template
 
+<p align="center">
+  <img src="docs/img/banner-en.png" alt="" width="100%">
+</p>
+
 This repository provides a GitHub Pull Request automation template designed for team workflows that value clear review communication, consistent labeling, and automated task ownership. It is structured around a Korean-first collaboration style, but it can also be adapted for international repositories that need a more standardized PR process.
 
 ## Overview
